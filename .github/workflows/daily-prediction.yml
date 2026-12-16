@@ -2,7 +2,7 @@ name: Daily water height prediction
 
 on:
   schedule:
-    #runs every day at 6:17 AM Central cause 00:00 is BUST
+    #runs every day at 6:17 AM Central cause 00:00 is BUSY
     - cron: '17 12 * * *'
   #so i can run by hand if needed
   workflow_dispatch:
